@@ -73,7 +73,23 @@ I help founders, startups and small businesses ship real products with **Lovable
 | **2. Build & fix** | Pages, database, auth, payments and AI features, with progress updates along the way. |
 | **3. Test & deploy** | Desktop + mobile testing, custom domain, deployment and a clean GitHub handoff. |
 
-<!-- FEATURED_PROJECTS: Lovable project repos will be listed here -->
+---
+
+## ⭐ Featured projects
+
+<a href="https://github.com/susie-a-878/pulse-crm">
+  <img src="https://raw.githubusercontent.com/susie-a-878/pulse-crm/main/docs/screenshots/dashboard.png" alt="Pulse CRM dashboard" />
+</a>
+
+### [Pulse CRM](https://github.com/susie-a-878/pulse-crm)
+A modern sales CRM with a drag-and-drop pipeline, contacts, tasks and a live revenue dashboard. React + TypeScript + Tailwind CSS + **Supabase** (Postgres, Auth, Row Level Security), with optimistic UI and a local demo mode.
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Pulse CRM**](https://github.com/susie-a-878/pulse-crm) | Sales pipeline, contacts, tasks, revenue dashboard | React · TypeScript · Tailwind · Supabase |
+| [**Dealership AI Backend**](https://github.com/susie-a-878/Dealership-AI-Backend) | Multi-tenant WhatsApp AI assistant for car dealerships | FastAPI · Supabase · Pinecone RAG |
+| [**FastAPI Staking Service**](https://github.com/susie-a-878/Python-Fast-Api-Redis-Celery-Staking) | Crypto staking backend with background workers | FastAPI · Redis · Celery · Docker |
+| [**Web Technologies**](https://github.com/susie-a-878/Web-Technologies) | Front-end projects collection | Angular · React · TypeScript · Firebase |
 
 ---
 
